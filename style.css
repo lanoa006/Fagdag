@@ -1,0 +1,124 @@
+#imageCarouselContainer {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: 20vw;
+    aspect-ratio: 0.8;
+}
+
+#bookingOption {
+    border-radius: 10px;
+    height: 100%;
+    width: 100%;
+    cursor: pointer;
+}
+
+#bookingOptionName, #bookingOptionDescription {
+    position: absolute;
+    height: 30%;
+    width: 60%;
+    top: 20%;
+    left: 10%;
+    transform: translate(0%, -50%);
+    color: white;
+    -webkit-text-stroke: 1px #080808;
+    font-weight: bold;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+#previousOptionButton, #nextOptionButton {
+    height: 10%;
+    width: 5%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 40px;
+    cursor: pointer;
+    box-shadow: 1px 1px 5px 1px #888888;
+}
+
+#previousOptionButton {
+    left: 35%;
+}
+
+#nextOptionButton {
+    left: 65%;
+}
+
+#bookingOptionDescription {
+    top: 50%;
+    font-size: 30px;
+}
+
+#bookingOptionImage {
+    height: 100%;
+    width: 100%;
+    border-radius: 9px;
+    object-fit: cover;
+    box-shadow: 2px 2px 10px 2px #888888;
+}
+
+#backgroundImage {
+    height: 95vh;
+    width: 40vw;
+    object-fit: contain;
+}
+
+#title {
+    position: absolute;
+    top: 10%;
+    left: 70%;
+    transform: translate(-50%, -50%);
+    font-size: 50px;
+    text-decoration: underline;
+    text-decoration-thickness: 3px;
+    text-decoration-color: goldenrod;
+}
+
+#titleUnderline {
+    position: absolute;
+    height: 0.5vh;
+    width: 15vw;
+    top: 15%;
+    left: 70%;
+    transform: translate(-50%, -50%);
+    background-color: white;
+}
+
+#bookingDetails {
+    position: absolute;
+    height: 10vh;
+    width: 30vw;
+    top: 40%;
+    left: 73%;
+    transform: translate(-50%, -50%);
+    font-size: 50px;
+}
+
+.bookButton {
+    position: absolute;
+    height: 5vh;
+    width: 9vw;
+    top: 90%;
+    left: 70%;
+    transform: translate(-50%, -50%);
+    background-color: lime;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+#bookButtonChristmas {
+    left: 60%;
+}
+
+#bookButtonWinter {
+    left: 70%;
+}
+
+#bookButtonEaster {
+    left: 80%;
+}
